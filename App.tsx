@@ -7,7 +7,8 @@ import HomeScreen from './src/views/HomeScreen';
 import SumadoraScreen from './src/views/SumadoraScreen';
 import TablaScreen from './src/views/TablaScreen';
 import TraductorScreen from './src/views/TraductorScreen';
-
+import ExperienciaPersonalScreen from './src/views/ExperienciaPersonalScreen';
+ 
 type MaterialIconName = ComponentProps<typeof MaterialIcons>['name'];
 
 const Tab = createBottomTabNavigator();
@@ -55,8 +56,8 @@ export default function App() {
               case 'Tabla':
                 iconName = 'table-chart';
                 break;
-              default:
-                iconName = 'help';
+              case 'Video':
+                iconName = 'video-library';
                 break;
             }
 
@@ -68,6 +69,7 @@ export default function App() {
         <Tab.Screen name="Sumadora" component={SumadoraScreen} />
         <Tab.Screen name="Traductor" component={TraductorScreen} />
         <Tab.Screen name="Tabla" component={TablaScreen} />
+        <Tab.Screen name="Video" component={ExperienciaPersonalScreen} />
       </Tab.Navigator>
     </NavigationContainer>
   );
