@@ -1,3 +1,5 @@
+
+//Elvis Jesus Hernandez | 2021-0805
 import React, { useState } from 'react';
 import { Keyboard, Pressable, StyleSheet, Text, TextInput, TouchableWithoutFeedback, View } from 'react-native';
 import BackGroundScreen from '../components/BackGroundScreen';

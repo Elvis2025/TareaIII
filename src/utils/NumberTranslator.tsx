@@ -1,3 +1,4 @@
+//Elvis Jesus Hernandez | 2021-0805
 export function numberToSpanish(value: number): string {
   if (!Number.isInteger(value) || value < 1 || value > 1000) {
     return 'Ingrese un número entero del 1 al 1000';

@@ -1,3 +1,4 @@
+//Elvis Jesus Hernandez | 2021-0805
 import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, TextInput } from 'react-native';
 import BackGroundScreen from '../components/BackGroundScreen';
@@ -13,6 +14,7 @@ export default function TraductorScreen() {
   };
 
   return (
+    //Elvis Jesus Hernandez | 2021-0805
     <BackGroundScreen
       title="Traductor de números"
       subtitle=""
